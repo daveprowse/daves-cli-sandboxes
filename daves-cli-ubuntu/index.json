@@ -1,0 +1,12 @@
+{
+  "title": "DAVE'S CLI Ubuntu Sandbox",
+  "description": "A free Ubuntu machine for following any lab on davescli.com.",
+  "details": {
+    "intro": { "text": "intro.md" },
+    "steps": [
+      { "title": "Your sandbox is ready", "text": "step1.md" }
+    ],
+    "finish": { "text": "finish.md" }
+  },
+  "backend": { "imageid": "ubuntu" }
+}
